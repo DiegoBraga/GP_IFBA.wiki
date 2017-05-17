@@ -1,4 +1,4 @@
-**DEIVID FERREIRA**: Nota 8,00 (Entregou duas versões. Foi pontuada pela segunda versão.)
+**DEIVID FERREIRA**: Nota 8,00 (Entregou duas versões. Foi avaliado pela segunda versão.)
 
 JUSTIFICATIVA - Melhorar a escrita. O conteúdo está OK.
 
@@ -15,9 +15,10 @@ PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e ten
 (Desconto de 1,0)
 
 -----------------------------------------------------------------------------------
-**IANA RANIELE**:  Nota 8,25 (Entregou duas versões. Foi pontuada pela segunda versão.)
+**IANA RANIELE**:  Nota 8,25 (Entregou duas versões. Foi avaliado pela segunda versão.)
 
 PARTES INTERESSADAS - Não está claro o que você escreveu na coluna Grau .
+
 (Desconto 0,75)
 
 JUSTIFICATIVA - O conteúdo está OK, porém a escrita pode melhorar para facilitar a leitura e o entendimento.
@@ -28,14 +29,14 @@ Possui frases muito longas, com cerca de 5 linhas.
 (Desconto 1,00)
 
 -----------------------------------------------------------------------------------
-**CARLOS RAMIRO**: Nota 5,0 (Entregou apenas a versão 1 - Foi pontuado pela versão entregue)
+**CARLOS RAMIRO**: Nota 5,0 (Entregou apenas a versão 1 - Foi avaliado pela versão entregue)
 
 JUSTIFICATIVA - Precisa melhorar muito a escrita. 
 
 Frases confusas "ciclo vivido pela cidade turística a alta e a baixa"
 Frases muito longas. Você possui frases de 7 linhas, 5 linhas.. Se você comparar recomendações de que frases para uma boa clareza de artigos não deve ultrapassar 20 palavras, você possui frases de quase 100 palavras.
 
-(Desconto de 1,5)
+(Desconto de 1,50)
 
 OBJETIVO - Não está claro sobre o que o seu projeto se trata. Um sistema de que ? De supermercado ? Fidelizar o cliente em que tipo de serviço ? O objetivo tem que estar claro de modo que qualquer pessoa que leia já saiba do que se trata.
 
@@ -59,7 +60,7 @@ PARTES INTERESSADAS - Esse é um tópico fundamental no projeto. Ele definirá t
 Cronograma de Marcos - Parece que foi quase que uma reprodução das frases contidas no template. Poderia ter feito um planejamento mais singular.
 
 -----------------------------------------------------------------------------------
-**MARCELO FREITAS**: Nota 7,0 (Entregou duas versões. Foi pontuada pela segunda versão.)
+**MARCELO FREITAS**: Nota 7,0 (Entregou duas versões. Foi avaliado pela segunda versão.)
 
 
 JUSTIFICATIVA - Algumas frases longas, mas não são muitas. O conteúdo está bom porém o texto pode ser melhorado para uma melhor entendimento.
@@ -79,7 +80,7 @@ CRONOGRAMA DE MARCOS - Parece que foi quase que uma reprodução das frases cont
 
 
 ----------------------------------------------------------------------------------
-Romenic Silva - Nota 6,5 (Foi avaliado pelo 2º versão)
+**ROMENIC SILVA** - Nota 6,5 (Foi avaliado pelo 2º versão)
 
 
 JUSTIFICATIVA - Frase muito longas que dificultam a leitura e o entendimento. As duas primeiras frases da sua justificativa possuem 10 linhas no total, ou seja, você usou 5 linhas para cada frase.  Você deve criar frases mais curtas com cerca de 2, até 3 linhas.
@@ -99,12 +100,12 @@ O tópico de restrições parece que você não entendeu muito bem. Tudo o que v
 
 PREVISÃO DE ORÇAMENTO
 
-Os valores colocados são baseados em que ? Você tirou da sua cabeça ? Foi o desenvolvedor que cobrou ? Enfim, você deve explicar de onde saiu os valores.
+Os valores colocados são baseados em que ? Você tirou de onde ? Foi o desenvolvedor que cobrou ? Enfim, você deve explicar de onde saiu os valores.
 
 (Desconto de 0,50)
 
 -------------------------------------------------------------------------
-Jadiel Barbosa - Nota 8,75 (Foi avaliado pelo 2º versão)
+**JADIEL BARBOSA** - Nota 8,75 (Entregou duas versões. Foi avaliado pela segunda versão)
 
  JUSTIFICATIVA - Apenas a última frase do parágrafo ficou confusa(muito grande - 5 linhas). Porém, todo o restante do texto está bastante claro e com uma pontuação boa.
 
@@ -124,7 +125,7 @@ Os valores colocados são baseados em que ? Você tirou da sua cabeça ? Foi o d
 (Desconto de 0,50)
 
 -----------------------------------------------------------------
-Valdieres Santos - Nota 7,00
+**VALDIERES SANTOS** - Nota 7,00 (Entregou apenas uma versão)
 
 
 JUSTIFICATIVA -  - Repetição de advérbios (Atualmente).
@@ -137,23 +138,18 @@ JUSTIFICATIVA -  - Repetição de advérbios (Atualmente).
 
 (Desconto de 1,5)
 
-
-
 PREMISSAS
 
 Existem elementos na premissa que não estão de acordo com o que foi discutido em sala durante o uso do Canvas. Premissas se referem ao stakeholders e fatores externos. Restrições sim, se referem a equipe.	
 
 (Desconto de 0,50)
 
-
 PARTES INTERESSADAS - Incompleto. Deve manter o que já possui, porém nvas colunas deviam ser criadas com outras informações. Foi passado no email as páginas a serem utilizadas como referência para a construção desse tópico.
 
 (Desconto de 1,0)
 
-
 ---------------------------------------------------------------
-
-Islande - 9,25
+**ISLANDE PENA** - Nota 9,25 (Entregou duas versões. Foi avaliado pela segunda versão)
 
 JUSTIFICATIVA - Está legal. Pode melhorar um pouco.
 
@@ -164,11 +160,10 @@ PARTES INTERESSADAS - Incompleto. Foi informado por email as páginas para você
 (Desconto de 0,75)
 
 ---------------------------------------------------------------
+**FLÁVIO SOUZA** : Nota 8,50 (Entregou duas versões. Foi avaliado pela segunda versão)
 
-Flávio  - 8,50
 
 JUSTIFICATIVA - Boa.
-
 
 PREMISSAS
 
