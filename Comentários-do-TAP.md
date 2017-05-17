@@ -173,11 +173,6 @@ PARTES INTERESSADAS - Incompleto. Foi informado por email as páginas para você
 (Desconto de 1,00)
 
 ---------------------------------------------------------------
-
-Iana *
-
-
----------------------------------------------------------------
 **ADRIANA QUARESMA**: Nota 8,00 (Entregou apenas uma versão, no segundo momento)
 
 
@@ -203,6 +198,4 @@ RESTRIÇÕES - O professor tem que ter "conhecimento prévio" e não "uma prévi
 Desconto de 1,00 pelos últimos três itens avaliados)
 
 ---------------------------------------------------------------
-
-Marcelo *
 
