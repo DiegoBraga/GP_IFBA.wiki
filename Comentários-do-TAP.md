@@ -72,7 +72,7 @@ REQUISITOS - O seu tópico de requisito alguns não claros, ou redundantes e ou 
 (Desconto 1,00) 
 
 
-PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e tenha que implementar esse projeto, eu não sei qual dessas partes interessadas tem maior poder sobre o projeto. É comum se iniciar o projeto por aquelas partes interessadas que possuem mais inflência no projeto e aqui eu não sei quem terá.
+PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e tenha que implementar esse projeto, eu não sei qual dessas partes interessadas tem maior poder sobre o projeto. É comum se iniciar o projeto por aquelas partes interessadas que possuem mais influência no projeto e aqui eu não sei quem terá.
 
 (Desconto de 1,0)
 
@@ -120,21 +120,19 @@ Existem elementos na premissa que não estão de acordo com o que foi discutido 
 
 REVISÃO DE ORÇAMENTO
 
-Os valores colocados são baseados em que ? Você tirou da sua cabeça ? Foi o desenvolvedor que cobrou ? Enfim, você deve explicar de onde saiu os valores. Toda seção, de qualuqer plano, fique à vontade para acrescentar o máximo de informações relevantes para o entendimento do que está sendo dito alí.
+Os valores colocados são baseados em que ? Você tirou de onde ? Foi o desenvolvedor que cobrou ? Enfim, você deve explicar de onde saiu os valores. Toda seção, de qualquer plano, fique à vontade para acrescentar o máximo de informações relevantes para o entendimento do que está sendo dito alí.
 
 (Desconto de 0,50)
 
 -----------------------------------------------------------------
-**VALDIERES SANTOS** - Nota 7,00 (Entregou apenas uma versão)
+**VALDIERES SANTOS** - Nota 7,00 (Entregou apenas uma versão, no segundo momento)
 
 
-JUSTIFICATIVA -  - Repetição de advérbios (Atualmente).
-                 - Não é "extensa quantidade de cadastro", ao meu ver é um cadastro de tamanho exenso.
-                
-                 - Existe um "gap" muito grande entre o primeiro parágrafo e o segundo. Deixar mais claro como é feito hoje o uso dos softwares é fundamental para o entendimento das informações que estão por vir no seu documento. Por exemplo, como acontece o controle de carros ? Você não explica antes e já diz que ele é inflexível. Porque limita a quantidade de passageiros ? Ninguém sabe só lendo o seu texto.
-
-		- Erros de portuguÊs "tonando"
-		- Início de frase estranho "Ocorre também"
+JUSTIFICATIVA -  Repetição de advérbios (Atualmente).
+Não é "extensa quantidade de cadastro", ao meu ver é um cadastro de tamanho extenso.
+Existe um "gap" muito grande entre o primeiro parágrafo e o segundo. Deixar mais claro como é feito hoje o uso dos softwares é fundamental para o entendimento das informações que estão por vir no seu documento. Por exemplo, como acontece o controle de carros ? Você não explica antes e já diz que ele é inflexível. Porque limita a quantidade de passageiros ? Ninguém sabe só lendo o seu texto.
+Erros de português "tonando"
+Início de frase estranho "Ocorre também"
 
 (Desconto de 1,5)
 
@@ -185,10 +183,10 @@ Iana *
 
 
 ---------------------------------------------------------------
-Adriana  - 8,00
+**ADRIANA QUARESMA**: Nota 8,00 (Entregou apenas uma versão, no segundo momento)
+
 
 JUSTIFICATIVA - Boa
-
 
 PARTES INTERESSADAS - Incompleto. Foi informado por email as páginas para você ter como referência a construção desse tópico. Olhe as observações dos outros colegas nesse quesito que serve para você. 
 
@@ -196,8 +194,7 @@ Veja a escrita dessa parte interessada "Responsável pelo Aluno". Os verbos "tom
 
 (Desconto de 1,00)
 
-
-REQUISITOS DE ALTO NÍVEL - Não é "ter um raciocínio lógico.." Você está fazendo um projeto que tem como um dos requisitos "Desenvolver ou Implantar um raciocínio lógico mais sagaz. Isso sim é um requisito do seu serviço. O mesmo vale para o terceito requisito. A ideia é capacitar os alunos na compreensão de enunciados..
+REQUISITOS DE ALTO NÍVEL - Não é "ter um raciocínio lógico.." Você está fazendo um projeto que tem como um dos requisitos "Desenvolver ou Implantar um raciocínio lógico mais sagaz. Isso sim é um requisito do seu serviço. O mesmo vale para o terceiro requisito. A ideia é capacitar os alunos na compreensão de enunciados..
 
 
 NÃO ESCOPO - O que seria formas matemática ? Não seria fórmulas ?
@@ -208,7 +205,7 @@ Não acho adequado incluir o tópico da alimentação aqui. Ao meu ver, isso des
 RESTRIÇÕES - O professor tem que ter "conhecimento prévio" e não "uma prévia"
 
 
-Desconto de 1,00 pelos últimos três ítens avaliados)
+Desconto de 1,00 pelos últimos três itens avaliados)
 
 ---------------------------------------------------------------
 
