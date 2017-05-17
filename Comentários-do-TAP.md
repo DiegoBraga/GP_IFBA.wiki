@@ -15,18 +15,14 @@ PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e ten
 (Desconto de 1,0)
 
 -----------------------------------------------------------------------------------
-**IANA RANIELE**:  Nota 8,25 (Entregou duas versões. Foi avaliado pela segunda versão.)
+**IANA RANIELE**:  Nota 9,25 (Entregou duas versões. Foi avaliado pela segunda versão.)
+
+
+JUSTIFICATIVA - Bom. Um ajuste ou outro ainda pode ser feito.
+Duplicação da palavra estágio.
 
 PARTES INTERESSADAS - Não está claro o que você escreveu na coluna Grau .
-
 (Desconto 0,75)
-
-JUSTIFICATIVA - O conteúdo está OK, porém a escrita pode melhorar para facilitar a leitura e o entendimento.
-
-Possui frases muito longas, com cerca de 5 linhas.
-Última frase da justificativa também está estranho iniciar com um " E ".
-
-(Desconto 1,00)
 
 -----------------------------------------------------------------------------------
 **CARLOS RAMIRO**: Nota 5,0 (Entregou apenas a versão 1 - Foi avaliado pela versão entregue)
@@ -60,16 +56,12 @@ PARTES INTERESSADAS - Esse é um tópico fundamental no projeto. Ele definirá t
 Cronograma de Marcos - Parece que foi quase que uma reprodução das frases contidas no template. Poderia ter feito um planejamento mais singular.
 
 -----------------------------------------------------------------------------------
-**MARCELO FREITAS**: Nota 7,0 (Entregou duas versões. Foi avaliado pela segunda versão.)
+**MARCELO FREITAS**: Nota 8,50 (Entregou duas versões. Foi avaliado pela segunda versão.)
 
 
-JUSTIFICATIVA - Algumas frases longas, mas não são muitas. O conteúdo está bom porém o texto pode ser melhorado para uma melhor entendimento.
+JUSTIFICATIVA - O conteúdo está bom, porém o texto pode ser melhorado, sobretudo a pontuação.
 
-(Desconto 1,00)
-
-REQUISITOS - O seu tópico de requisito alguns não claros, ou redundantes e ou precisa trocar verbo principal.
-
-(Desconto 1,00) 
+(Desconto 0,50)
 
 
 PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e tenha que implementar esse projeto, eu não sei qual dessas partes interessadas tem maior poder sobre o projeto. É comum se iniciar o projeto por aquelas partes interessadas que possuem mais influência no projeto e aqui eu não sei quem terá.
@@ -77,6 +69,8 @@ PARTES INTERESSADAS - Incompleto. Caso eu seja um engenheiro de requisitos e ten
 (Desconto de 1,0)
 
 CRONOGRAMA DE MARCOS - Parece que foi quase que uma reprodução das frases contidas no template. 
+
+Previsão de Orçamento - Qual o valor final ? 30.300 ? Não ficou claro como chegou nesses valores. Poderia comentar um pouco nesse tópico explicando.
 
 
 ----------------------------------------------------------------------------------
