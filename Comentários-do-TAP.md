@@ -22,6 +22,7 @@ JUSTIFICATIVA - Bom. Um ajuste ou outro ainda pode ser feito.
 Duplicação da palavra estágio.
 
 PARTES INTERESSADAS - Não está claro o que você escreveu na coluna Grau .
+
 (Desconto 0,75)
 
 -----------------------------------------------------------------------------------
