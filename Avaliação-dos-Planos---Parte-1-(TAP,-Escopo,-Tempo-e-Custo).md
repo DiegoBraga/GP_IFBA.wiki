@@ -1,6 +1,6 @@
 **Alejandro**
 
-A escrita muito boa. Fez uso de questionário para coleta de requisitos e criação fidedigno de protótipos. Os testes foram bem especificados, sobretudo referente as entradas no sistema.
+A escrita muito boa. Fez uso de questionário para coleta de requisitos bem como a criação fidedigna de protótipos. Os testes foram bem especificados, sobretudo referente as entradas no sistema.
 
 O cronograma de marcos pode melhorar. Além disso, a EAP deve estar compatível com tal cronograma. Porém, a sua EAP não mostra a ordem com que os módulos serão entregues.
 
