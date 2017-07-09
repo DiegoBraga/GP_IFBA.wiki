@@ -1,3 +1,13 @@
+**Adriana**
+
+A escrita está boa do TAP. Porém, no tópico partes interessadas você deveria deixar mais claro quem tem mais interesse no projeto, influência/poder das partes interessadas. Com essas informações o gerente de projeto saberá a quem ele deve estar a todo instante satisfazendo as expectativas, a quem ele deve estar a todo instante informando sobre os avanços do projeto e etc. Alguns erros pequenos também foram detectados na revisão. no mais o TAP está ok.
+
+No plano de escopo você deveria ter proposto algum artefato que pudesse extrair os requisitos das partes interessadas no projeto, sobretudo o dos professores e  diretor(a). Por exemplo, nenhum requisito advindo do professor foi colocado. Um professor poderia ter colocado como requisito que todo problema ou enunciado tratado no curso fosse contextualizado na cidade de Porto Seguro. 
+
+No plano de gerenc. do tempo você não informa de onde você se baseou para estimar a duração das atividades. Existe atividades que ficaram sem precedência no project libre. 
+
+O plano de gerenc. dos custos ficou organizado, mas você não deixa claro quantas horas o ministrante trabalha por dia durante a execução. São 8 horas ? Além disso, seria importante informar como você obteve a informação de salários de alguns professores da rede municipal. Por que sem elemento comprobatório a informação fica sem muita validade.
+
 **Alejandro**
 
 A escrita muito boa. Fez uso de questionário para coleta de requisitos bem como a criação fidedigna de protótipos. Os testes foram bem especificados, sobretudo referente as entradas no sistema.
