@@ -29,7 +29,7 @@ A escrita está boa do TAP. Porém, no tópico partes interessadas você deveria
 
 No plano de escopo você deveria ter proposto algum artefato que pudesse extrair os requisitos das pessoas que estão no mundo da Liga Baiana de Downhill. Por que o que dá a impressão é que todos os requisitos foram obtidos exclusivamente de você, o que faz os requisitos não ter tanta credibilidade. Embora o seu projeta seja simples, não custava você entrevistar algumas pessoas e ver se alguma outra funcionalidade não poderia ter sido incluída no seu projeto. 
 
-A divisão e os recursos utilizados para estimar cada atividade, bem como os recursos que cada uma delas necessita ficaram claros, porém você não fez o plano de gerenc. do tempo. Nele que você deveria explicar dentre outras coisas,  baseado em que você fez a estimativa de duração das atividades. Deixar claro por quais razões determinada atividade pode ser feita em paralelo e mesmo de forma serial. 
+A divisão e os recursos utilizados para estimar cada atividade, bem como os recursos que cada uma delas necessita ficaram claros, porém você não fez o plano de gerenc. do tempo. Nele que você deveria explicar dentre outras coisas como você se baseou para fazer as estimativas de duração das atividades. Deixar claro por quais razões determinada atividade pode ser feita em paralelo ou mesmo de forma serial. 
 
 No plano de gerenc. dos custos não é possível ver o valor final do projeto, nem quanto é gasto com cada recursos necessário para o projeto ser executado. O custo das esteiras, por qual razão não foi colocado, por exemplo ?
 
