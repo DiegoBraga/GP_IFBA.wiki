@@ -99,7 +99,7 @@ O plano de custo também ficou simples. Com relação a estimativa de custo não
 
 **Marcelo**
 
-No TAP faltou você descrever quem tem mais interesse no projeto, mais influência entre as partes interessadas. No cronograma de marcos foi colocado algumas datas intercaladas mas não se esplica por qual motivo.
+No TAP faltou você descrever quem tem mais interesse no projeto, mais influência entre as partes interessadas. No cronograma de marcos foi colocado algumas datas intercaladas mas não se explica por qual motivo.
 
 No seu plano de gerenciamento do escopo você em nenhum momento diz como você chegou nos requisitos. O que nos permite concluir que todo o software está na sua mente, isto é, considerando que um número grande de partes interessadas vá fazer uso do software, não podemos dar tanta credibilidade ao ponto de vista de uma única pessoa. Na sua EAP deveria constar a implementação do banco de dados. Toda a tarefa a ser realizada no projeto deve constar na EAP. A escrita também do plano precisa melhorar, alguns erros de português.
 
