@@ -107,3 +107,11 @@ No seu plano de gerenc. do tempo você não informa como você chegou nas estima
 
 No seu plano de gerenc. dos custos você informa o total de custo do projeto para 2 meses e 15 dias de projeto. Porém, no plano de tempo o seu projeto tem duração de 25 dias. Ou seja, existe um plano grave de duração no seu projeto. Também não conseguir entender como o valor do custo do projeto foi de 30 mil sendo que os salários de recursos humanos números quebrados como 2.883,23, 2.356,90. Você deveria deixar explícito como chegou no valor final.
 
+**Valdieres**
+
+A escrita precisa melhorar. O TAP possui alguns erros de português, assim como o escopo.
+
+Criação de protótipos fidedigno. Os testes foram bem especificados. As planilhas estão claras. Agora a EAP aparenta não está compatível com o cronograma de marcos.
+
+O plano de custo poderia ter deixado mais claro sobre o valor final do projeto. Além disso, não se deixa claro quanto cada recurso do projeto consome de gastos.
+
